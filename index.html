@@ -1,0 +1,43 @@
+html
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>轻触播放</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #111;
+            color: #fff;
+            font-family: sans-serif;
+        }
+        .player-box {
+            text-align: center;
+            padding: 30px;
+            border-radius: 16px;
+            background: #222;
+        }
+        audio {
+            width: 100%;
+            max-width: 300px;
+            margin-top: 20px;
+        }
+        h2 { margin: 0 0 10px 0; font-weight: normal; }
+    </style>
+</head>
+<body>
+    <div class="player-box">
+        <h2>🎵 专属音频</h2>
+        <p>点击下方播放按钮</p >
+        <!-- 把 src 换成你的音频直链 -->
+        <audio controls src="https://videotourl.com/audio/1796130850987-87ce5ab9-608a-4a03-bdf6-03a499bcd799.mp3">
+            你的浏览器不支持音频播放。
+        </audio>
+    </div>
+</body>
+</html>
